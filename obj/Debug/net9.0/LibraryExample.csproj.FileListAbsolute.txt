@@ -1,0 +1,14 @@
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\bin\Debug\net9.0\LibraryExample.exe
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\bin\Debug\net9.0\LibraryExample.deps.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\bin\Debug\net9.0\LibraryExample.runtimeconfig.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\bin\Debug\net9.0\LibraryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\bin\Debug\net9.0\LibraryExample.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.AssemblyInfoInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.AssemblyInfo.cs
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.csproj.CoreCompileInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\refint\LibraryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\LibraryExample.genruntimeconfig.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\LibraryExample\obj\Debug\net9.0\ref\LibraryExample.dll
